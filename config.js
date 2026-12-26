@@ -4,7 +4,7 @@
 const CONFIG = {
   // 1. YOUR PHOTO — put your image in the /assets folder and set the path here.
   //    Portrait, roughly 3:4 works best. If the file is missing, a neutral placeholder shows.
-  photo: "assets/profile.jpg",
+  photo: "profile.jpg",
   photoAlt: "Portrait of the founder of QUWA'A",
 
   // 2. PAYHIP PRODUCT LINKS — replace each placeholder with your real product URL.
