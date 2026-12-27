@@ -3,8 +3,8 @@
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{background:var(--bg);color:var(--text);font:400 1rem/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 body.lock{overflow:hidden}
-h1,h2,h3,.logo,.price{font-family:"Cormorant Garamond",Georgia,serif}
-h1,h2{font-weight:700;text-transform:uppercase;line-height:.95;letter-spacing:-.01em}
+h1,h2,h3,.logo,.price{font-family:Inter,system-ui,sans-serif}
+h1,h2{font-weight:700;text-transform:uppercase;line-height:1.02;letter-spacing:-.03em}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--text);outline-offset:3px}
 .wrap{max-width:1280px;margin:0 auto;padding:0 clamp(1.25rem,5vw,4rem)}
@@ -14,9 +14,9 @@ html.theming *{transition:background-color .45s,color .45s,border-color .45s!imp
 
 /* Intro */
 #intro{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:opacity .5s ease}
-#intro span{font:700 clamp(3rem,10vw,7rem)/1 "Cormorant Garamond",serif;letter-spacing:.08em;opacity:0;transition:opacity .4s ease}
 #intro img{width:min(60vw,320px);max-height:50vh;object-fit:contain;opacity:0;transition:opacity .4s ease}
-#intro.in span,#intro.in img{opacity:1}
+#intro.in img{opacity:1}
+[data-theme=cream] #intro img{filter:brightness(0)}
 #intro.out{opacity:0;pointer-events:none}
 
 /* Navigation */
@@ -34,7 +34,7 @@ html.theming *{transition:background-color .45s,color .45s,border-color .45s!imp
 /* Hero */
 .hero{min-height:100svh;padding-top:64px;position:relative;display:grid;align-items:center}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,6vw,6rem);align-items:center;padding-block:3rem 6rem}
-.hero h1{font-size:clamp(3.2rem,8.2vw,8rem)}
+.hero h1{font-size:clamp(2.1rem,4.4vw,4.2rem)}
 .hero h1 span{display:block}
 .hero p{max-width:34rem;margin-top:2rem;color:var(--muted);font-size:1.1rem}
 .photo-wrap{width:100%;max-width:460px;justify-self:end}
@@ -49,22 +49,22 @@ html.theming *{transition:background-color .45s,color .45s,border-color .45s!imp
 
 /* Sections */
 .sec{padding-block:clamp(5rem,12vw,10rem);border-top:1px solid var(--line)}
-.sec h2{font-size:clamp(2.4rem,6vw,5.5rem);max-width:16ch}
+.sec h2{font-size:clamp(1.9rem,4.2vw,3.6rem);max-width:16ch}
 .lead{max-width:38rem;margin-top:1.75rem;color:var(--muted);font-size:1.1rem}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,4vw,4rem);margin-top:4rem}
 .cols>div{border-top:1px solid var(--text);padding-top:1.25rem}
-.cols h3{font-size:1.9rem;letter-spacing:.1em;margin-bottom:.5rem}
+.cols h3{font-size:1.35rem;letter-spacing:.1em;margin-bottom:.5rem}
 
 #consistency h2{max-width:20ch}
 .long{max-width:40rem;margin-top:3rem;display:grid;gap:1.5rem;color:var(--muted);font-size:1.15rem}
-.long p:nth-child(3){font:700 clamp(1.8rem,4vw,3rem)/1.1 "Cormorant Garamond",serif;color:var(--text);margin-block:.5rem}
+.long p:nth-child(3){font:700 clamp(1.4rem,3vw,2.2rem)/1.2 Inter,system-ui,sans-serif;color:var(--text);margin-block:.5rem}
 .long p:last-child{color:var(--text)}
 
 /* Cards */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:4rem}
 .card{display:flex;flex-direction:column;padding:2.25rem;border:1px solid var(--line);border-radius:24px;background:var(--surface);transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s}
 .card:hover{transform:translateY(-6px);border-color:var(--muted)}
-.card h3{font-size:2rem;line-height:1.05;text-transform:uppercase;margin:.6rem 0 1rem}
+.card h3{font-size:1.5rem;line-height:1.05;text-transform:uppercase;margin:.6rem 0 1rem}
 .tag{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 .card ul{list-style:none;padding:0;margin:1.5rem 0;display:grid;gap:.6rem;font-size:.95rem}
 .card li{padding-left:1.25rem;position:relative}
@@ -75,11 +75,11 @@ html.theming *{transition:background-color .45s,color .45s,border-color .45s!imp
 /* Pricing */
 .pricing{margin-top:auto;padding-top:2rem}
 .pricing s{font-size:1.1rem}
-.price{font-size:4rem;font-weight:700;line-height:1}
+.price{font-size:3.2rem;font-weight:700;line-height:1}
 .free{margin:1.25rem 0 1.75rem;padding:.9rem 0;border-block:1px solid var(--text);font-size:.85rem}
 
 .shop{display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(2.5rem,6vw,5rem) clamp(1.5rem,5vw,4rem);border:1px solid var(--line);border-radius:24px;background:var(--surface)}
-.shop h2{margin:1rem auto 0;font-size:clamp(2.4rem,5vw,4.5rem);max-width:none}
+.shop h2{margin:1rem auto 0;font-size:clamp(1.9rem,3.8vw,3.2rem);max-width:none}
 .shop .lead{margin-inline:auto}
 .shop-r{margin-top:2.5rem}
 
@@ -91,7 +91,7 @@ html.theming *{transition:background-color .45s,color .45s,border-color .45s!imp
 
 /* Final + footer */
 .final{text-align:center}
-.final h2{max-width:none;font-size:clamp(3rem,10vw,9rem)}
+.final h2{max-width:none;font-size:clamp(2.3rem,7vw,5.5rem)}
 .final .lead{margin-inline:auto;margin-bottom:2.5rem}
 footer{border-top:1px solid var(--line);padding:3rem 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:space-between;align-items:flex-end}
