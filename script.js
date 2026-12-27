@@ -39,7 +39,7 @@
   $("#guides").innerHTML = `<div class="wrap"><h2>${R.guides.h}</h2><p class="lead">${R.guides.p}</p>
     <div class="grid3">${R.guides.items.map(g => `<article class="card">
       <span class="tag">${R.guides.offer}</span><h3>${g.title}</h3><p class="muted">${g.desc}</p>
-      <div class="pricing"><s class="muted">${P.original}</s><div class="price">${P.current}</div></div>
+      <div class="pricing">${P.original ? `<s class="muted">${P.original}</s>` : ""}<div class="price">${P.current}</div></div>
       <p class="free">${R.guides.tracker}</p>
       <a class="btn" href="${C.links[g.key]}" target="_blank" rel="noopener">${g.btn}</a>
     </article>`).join("")}</div></div>`;
