@@ -16,7 +16,7 @@ const CONFIG = {
   },
 
   // 3. PRICES
-  prices: { original: "$29.99", current: "$14.99" },
+  prices: { original: "", current: "$14.99" },
 
   // 4. THEME COLOURS ("dark" or "cream" opens first for new visitors)
   defaultTheme: "dark",
@@ -72,7 +72,7 @@ const CONFIG = {
     guides: {
       h: "CHOOSE YOUR PLAN. COMMIT TO YOUR PROGRESS.",
       p: "Choose the training structure that fits your lifestyle and get the guidance you need to stay consistent.",
-      offer: "LIMITED-TIME OFFER",
+      offer: "GYM GUIDE",
       tracker: "Includes a FREE 90-Day Consistency Tracker.",
       items: [
         { key: "three", title: "3-DAY FULL BODY GUIDE",             desc: "Your complete three-day training structure.", btn: "GET THE 3-DAY GUIDE" },
